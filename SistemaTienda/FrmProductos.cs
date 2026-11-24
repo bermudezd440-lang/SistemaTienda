@@ -23,7 +23,6 @@ namespace SistemaTienda
 
             conexion = new SqlConnection(cadenaConexion);
 
-            ProbarConexion();
 
             CargarProductos();
 
