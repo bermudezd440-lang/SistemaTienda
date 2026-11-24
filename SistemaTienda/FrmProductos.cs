@@ -13,15 +13,17 @@ namespace SistemaTienda
 {
     public partial class FrmProductos : Form
     {
-
+    
         private string cadenaConexion = "Server=localhost;Database=registro de productos;User Id=sa;Password=dayana24;Encrypt=False;TrustServerCertificate=True;";
         private SqlConnection conexion = null!;
-
+        
         public FrmProductos()
         {
             InitializeComponent();
 
             conexion = new SqlConnection(cadenaConexion);
+
+            ProbarConexion();
 
             CargarProductos();
 
@@ -117,8 +119,8 @@ namespace SistemaTienda
 
                     conexion.Open();
                     comando.ExecuteNonQuery();
-                    conexion.Close();
-                }
+                conexion.Close();
+            }
 
                 MessageBox.Show("Producto guardado correctamente.");
 
@@ -162,6 +164,7 @@ namespace SistemaTienda
                 using (SqlCommand comando = new SqlCommand(consulta, conexion))
 
                 {
+                    comando.Parameters.AddWithValue("@Codigo", txtCodigo.Text.Trim());
                     comando.Parameters.AddWithValue("@Nombre", txtNombre.Text.Trim());
                     comando.Parameters.AddWithValue("@Precio", precio);
                     comando.Parameters.AddWithValue("@Categoria", cmbCategoria.SelectedValue);
@@ -232,7 +235,7 @@ namespace SistemaTienda
                     if (filas > 0)
                     {
                         MessageBox.Show("Producto eliminado correctamente.");
-                        CargarProductos();
+                CargarProductos();
 
                         txtCodigo.Clear();
                         txtNombre.Clear();
@@ -252,7 +255,7 @@ namespace SistemaTienda
 
                 MessageBox.Show("Error al eliminar el producto: " + ex.Message);
             }
-        }
+            }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
         {

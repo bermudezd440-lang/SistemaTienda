@@ -64,4 +64,4 @@ namespace SistemaTienda
             this.Close();
         }
     }
-} 
+}
