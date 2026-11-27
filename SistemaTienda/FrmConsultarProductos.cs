@@ -34,6 +34,7 @@ namespace SistemaTienda
                             m.Id_Productos AS Codigo,
                             m.Nombre,
                             m.Precio,
+                            m.Cantidad,
                             c.Nombre AS Categoria
                         FROM Mercancia m
                         INNER JOIN Categoria c

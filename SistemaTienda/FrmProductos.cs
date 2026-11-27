@@ -60,6 +60,7 @@ namespace SistemaTienda
                 m.Id_Productos,
                 m.Nombre,
                 m.Precio,
+                m.Cantidad,
                 c.Nombre AS Categoria
                 FROM Mercancia m
                 INNER JOIN Categoria c
@@ -88,6 +89,7 @@ namespace SistemaTienda
                 if (txtCodigo.Text.Trim() == "" ||
                     txtNombre.Text.Trim() == "" ||
                     txtPrecio.Text.Trim() == "" ||
+                    txtCantidad.Text.Trim() == "" ||
                     cmbCategoria.SelectedValue == null)
                 {
                     MessageBox.Show("Por favor, completa todos los campos.");
@@ -100,11 +102,17 @@ namespace SistemaTienda
                     return;
                 }
 
+                if (!int.TryParse(txtCantidad.Text, out int cantidad))
+                {
+                    MessageBox.Show("Ingresa una cantidad válida.");
+                    return;
+                }
+
                 string consulta = @"
                 INSERT INTO Mercancia
-                (Id_Productos, Nombre, Precio, Id_Categoria)
+                (Id_Productos, Nombre, Precio, Id_Categoria, Cantidad)
                 VALUES
-                (@Codigo, @Nombre, @Precio, @Categoria)";
+                (@Codigo, @Nombre, @Precio, @Categoria, @Cantidad)";
 
                 using (SqlCommand comando = new SqlCommand(consulta, conexion))
                 {
@@ -112,6 +120,7 @@ namespace SistemaTienda
                     comando.Parameters.AddWithValue("@Nombre", txtNombre.Text.Trim());
                     comando.Parameters.AddWithValue("@Precio", precio);
                     comando.Parameters.AddWithValue("@Categoria", cmbCategoria.SelectedValue);
+                    comando.Parameters.AddWithValue("@Cantidad", cantidad);
 
                     conexion.Open();
                     comando.ExecuteNonQuery();
@@ -138,6 +147,7 @@ namespace SistemaTienda
                 if (txtCodigo.Text.Trim() == "" ||
                     txtNombre.Text.Trim() == "" ||
                     txtPrecio.Text.Trim() == "" ||
+                    txtCantidad.Text.Trim() == "" ||
                     cmbCategoria.SelectedValue == null)
                 {
                     MessageBox.Show("Selecciona un producto y completa todos los campos.");
@@ -149,12 +159,18 @@ namespace SistemaTienda
                     MessageBox.Show("Ingresa un precio válido.");
                     return;
                 }
-
+                
+                if (!int.TryParse(txtCantidad.Text, out int cantidad))
+                {
+                    MessageBox.Show("Ingresa una cantidad válida.");
+                    return;
+                }
                 string consulta = @"
             UPDATE Mercancia
             SET Nombre = @Nombre,
                 Precio = @Precio,
-                Id_Categoria = @Categoria
+                Id_Categoria = @Categoria,
+                Cantidad = @Cantidad,
             WHERE Id_Productos = @Codigo";
 
                 using (SqlCommand comando = new SqlCommand(consulta, conexion))
@@ -164,6 +180,7 @@ namespace SistemaTienda
                     comando.Parameters.AddWithValue("@Nombre", txtNombre.Text.Trim());
                     comando.Parameters.AddWithValue("@Precio", precio);
                     comando.Parameters.AddWithValue("@Categoria", cmbCategoria.SelectedValue);
+                    comando.Parameters.AddWithValue("@Cantidad", cantidad);
                     comando.Parameters.AddWithValue("@Codigo", txtCodigo.Text.Trim());
 
                     conexion.Open();
@@ -236,6 +253,7 @@ namespace SistemaTienda
                         txtCodigo.Clear();
                         txtNombre.Clear();
                         txtPrecio.Clear();
+                        txtCantidad.Clear();
                         cmbCategoria.SelectedIndex = -1;
                     }
                     else
@@ -258,6 +276,7 @@ namespace SistemaTienda
             txtCodigo.Clear();
             txtNombre.Clear();
             txtPrecio.Clear();
+            txtCantidad.Clear();
 
             if (cmbCategoria.Items.Count > 0)
                 cmbCategoria.SelectedIndex = -1;

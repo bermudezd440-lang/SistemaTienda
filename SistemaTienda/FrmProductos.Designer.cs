@@ -43,6 +43,8 @@
             btnRegresar = new Button();
             lblPrecio = new Label();
             txtPrecio = new TextBox();
+            label1 = new Label();
+            txtCantidad = new TextBox();
             ((System.ComponentModel.ISupportInitialize)dgvProductos).BeginInit();
             SuspendLayout();
             // 
@@ -80,7 +82,7 @@
             // 
             lblNombre.AutoSize = true;
             lblNombre.BackColor = Color.MintCream;
-            lblNombre.Location = new Point(22, 188);
+            lblNombre.Location = new Point(16, 160);
             lblNombre.Name = "lblNombre";
             lblNombre.Size = new Size(186, 25);
             lblNombre.TabIndex = 3;
@@ -88,7 +90,7 @@
             // 
             // txtNombre
             // 
-            txtNombre.Location = new Point(227, 182);
+            txtNombre.Location = new Point(227, 160);
             txtNombre.Name = "txtNombre";
             txtNombre.Size = new Size(180, 31);
             txtNombre.TabIndex = 4;
@@ -97,7 +99,7 @@
             // 
             lblCategoria.AutoSize = true;
             lblCategoria.BackColor = Color.MintCream;
-            lblCategoria.Location = new Point(79, 265);
+            lblCategoria.Location = new Point(79, 221);
             lblCategoria.Name = "lblCategoria";
             lblCategoria.Size = new Size(88, 25);
             lblCategoria.TabIndex = 5;
@@ -106,7 +108,7 @@
             // cmbCategoria
             // 
             cmbCategoria.FormattingEnabled = true;
-            cmbCategoria.Location = new Point(227, 257);
+            cmbCategoria.Location = new Point(227, 218);
             cmbCategoria.Name = "cmbCategoria";
             cmbCategoria.Size = new Size(180, 33);
             cmbCategoria.TabIndex = 6;
@@ -123,7 +125,7 @@
             // btnGuardar
             // 
             btnGuardar.BackColor = Color.PaleGreen;
-            btnGuardar.Location = new Point(93, 431);
+            btnGuardar.Location = new Point(64, 431);
             btnGuardar.Name = "btnGuardar";
             btnGuardar.Size = new Size(123, 34);
             btnGuardar.TabIndex = 10;
@@ -134,7 +136,7 @@
             // btnActualizar
             // 
             btnActualizar.BackColor = Color.LightGreen;
-            btnActualizar.Location = new Point(345, 507);
+            btnActualizar.Location = new Point(302, 507);
             btnActualizar.Name = "btnActualizar";
             btnActualizar.Size = new Size(123, 34);
             btnActualizar.TabIndex = 12;
@@ -145,7 +147,7 @@
             // btnEliminar
             // 
             btnEliminar.BackColor = Color.PaleGreen;
-            btnEliminar.Location = new Point(93, 507);
+            btnEliminar.Location = new Point(64, 507);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(123, 34);
             btnEliminar.TabIndex = 13;
@@ -156,7 +158,7 @@
             // btnLimpiar
             // 
             btnLimpiar.BackColor = Color.LightGreen;
-            btnLimpiar.Location = new Point(345, 431);
+            btnLimpiar.Location = new Point(302, 431);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(123, 34);
             btnLimpiar.TabIndex = 14;
@@ -167,9 +169,9 @@
             // btnRegresar
             // 
             btnRegresar.BackColor = Color.Tomato;
-            btnRegresar.Location = new Point(635, 445);
+            btnRegresar.Location = new Point(604, 448);
             btnRegresar.Name = "btnRegresar";
-            btnRegresar.Size = new Size(149, 71);
+            btnRegresar.Size = new Size(166, 80);
             btnRegresar.TabIndex = 15;
             btnRegresar.Text = "REGRESAR";
             btnRegresar.UseVisualStyleBackColor = false;
@@ -179,7 +181,7 @@
             // 
             lblPrecio.AutoSize = true;
             lblPrecio.BackColor = Color.MintCream;
-            lblPrecio.Location = new Point(93, 327);
+            lblPrecio.Location = new Point(93, 286);
             lblPrecio.Name = "lblPrecio";
             lblPrecio.Size = new Size(60, 25);
             lblPrecio.TabIndex = 16;
@@ -187,10 +189,27 @@
             // 
             // txtPrecio
             // 
-            txtPrecio.Location = new Point(227, 325);
+            txtPrecio.Location = new Point(227, 280);
             txtPrecio.Name = "txtPrecio";
             txtPrecio.Size = new Size(180, 31);
             txtPrecio.TabIndex = 17;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Snow;
+            label1.Location = new Point(79, 338);
+            label1.Name = "label1";
+            label1.Size = new Size(83, 25);
+            label1.TabIndex = 18;
+            label1.Text = "Cantidad";
+            // 
+            // txtCantidad
+            // 
+            txtCantidad.Location = new Point(227, 338);
+            txtCantidad.Name = "txtCantidad";
+            txtCantidad.Size = new Size(180, 31);
+            txtCantidad.TabIndex = 19;
             // 
             // FrmProductos
             // 
@@ -198,6 +217,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LightSeaGreen;
             ClientSize = new Size(878, 594);
+            Controls.Add(txtCantidad);
+            Controls.Add(label1);
             Controls.Add(txtPrecio);
             Controls.Add(lblPrecio);
             Controls.Add(btnRegresar);
@@ -239,5 +260,7 @@
         private Button btnRegresar;
         private Label lblPrecio;
         private TextBox txtPrecio;
+        private Label label1;
+        private TextBox txtCantidad;
     }
 }
