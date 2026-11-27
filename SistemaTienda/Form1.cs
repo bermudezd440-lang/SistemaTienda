@@ -27,17 +27,11 @@ namespace SistemaTienda
         }
 
         private void btnSalir_Click(object sender, EventArgs e)
-        {
-            DialogResult resultado = MessageBox.Show(
-                "¿Está seguro de que desea salir?",
-                "Confirmar salida",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question);
-
-            if (resultado == DialogResult.Yes)
-            {
-                Application.Exit();
-            }
+        {           
+          FrmAcceso acceso = new FrmAcceso();
+            acceso.Show();
+            this.Close();
+            
         }
     }
 }

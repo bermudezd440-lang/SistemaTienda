@@ -78,7 +78,7 @@
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(336, 65);
             btnSalir.TabIndex = 3;
-            btnSalir.Text = "SALIR DEL SISTEMA";
+            btnSalir.Text = "REGRESAR";
             btnSalir.UseVisualStyleBackColor = false;
             btnSalir.Click += btnSalir_Click;
             // 
@@ -86,7 +86,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.LightBlue;
+            BackColor = Color.LightSeaGreen;
             ClientSize = new Size(878, 544);
             Controls.Add(btnSalir);
             Controls.Add(btnConsultar);

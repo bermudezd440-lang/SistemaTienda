@@ -61,8 +61,8 @@ namespace SistemaTienda
                 m.Nombre,
                 m.Precio,
                 c.Nombre AS Categoria
-            FROM Mercancia m
-            INNER JOIN Categoria c
+                FROM Mercancia m
+                INNER JOIN Categoria c
                 ON m.Id_Categoria = c.Id_Categoria";
 
                 SqlDataAdapter adaptador =
@@ -80,9 +80,6 @@ namespace SistemaTienda
                     "Error al cargar productos: " + ex.Message);
             }
         }
-
-
-
 
         private void btnGuardar_Click(object sender, EventArgs e)
         {
@@ -104,10 +101,10 @@ namespace SistemaTienda
                 }
 
                 string consulta = @"
-            INSERT INTO Mercancia
-            (Id_Productos, Nombre, Precio, Id_Categoria)
-            VALUES
-            (@Codigo, @Nombre, @Precio, @Categoria)";
+                INSERT INTO Mercancia
+                (Id_Productos, Nombre, Precio, Id_Categoria)
+                VALUES
+                (@Codigo, @Nombre, @Precio, @Categoria)";
 
                 using (SqlCommand comando = new SqlCommand(consulta, conexion))
                 {
@@ -118,7 +115,7 @@ namespace SistemaTienda
 
                     conexion.Open();
                     comando.ExecuteNonQuery();
-                conexion.Close();
+                    conexion.Close();
             }
 
                 MessageBox.Show("Producto guardado correctamente.");

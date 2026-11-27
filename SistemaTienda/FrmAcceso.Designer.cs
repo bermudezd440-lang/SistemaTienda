@@ -40,7 +40,8 @@
             // lblTitulo
             // 
             lblTitulo.AutoSize = true;
-            lblTitulo.Location = new Point(288, 45);
+            lblTitulo.BackColor = Color.White;
+            lblTitulo.Location = new Point(309, 45);
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(163, 25);
             lblTitulo.TabIndex = 0;
@@ -49,7 +50,8 @@
             // lblUsuario
             // 
             lblUsuario.AutoSize = true;
-            lblUsuario.Location = new Point(113, 133);
+            lblUsuario.BackColor = Color.MintCream;
+            lblUsuario.Location = new Point(130, 132);
             lblUsuario.Name = "lblUsuario";
             lblUsuario.Size = new Size(92, 25);
             lblUsuario.TabIndex = 1;
@@ -58,7 +60,8 @@
             // lblContraseña
             // 
             lblContraseña.AutoSize = true;
-            lblContraseña.Location = new Point(96, 217);
+            lblContraseña.BackColor = Color.MintCream;
+            lblContraseña.Location = new Point(113, 214);
             lblContraseña.Name = "lblContraseña";
             lblContraseña.Size = new Size(130, 25);
             lblContraseña.TabIndex = 2;
@@ -66,14 +69,14 @@
             // 
             // txtUsuario
             // 
-            txtUsuario.Location = new Point(274, 133);
+            txtUsuario.Location = new Point(288, 127);
             txtUsuario.Name = "txtUsuario";
             txtUsuario.Size = new Size(210, 31);
             txtUsuario.TabIndex = 3;
             // 
             // txtContraseña
             // 
-            txtContraseña.Location = new Point(274, 214);
+            txtContraseña.Location = new Point(288, 214);
             txtContraseña.Name = "txtContraseña";
             txtContraseña.Size = new Size(210, 31);
             txtContraseña.TabIndex = 4;
@@ -81,28 +84,31 @@
             // 
             // btnIngresar
             // 
-            btnIngresar.Location = new Point(138, 327);
+            btnIngresar.BackColor = Color.SpringGreen;
+            btnIngresar.Location = new Point(158, 310);
             btnIngresar.Name = "btnIngresar";
-            btnIngresar.Size = new Size(112, 34);
+            btnIngresar.Size = new Size(152, 82);
             btnIngresar.TabIndex = 5;
             btnIngresar.Text = "INGRESAR";
-            btnIngresar.UseVisualStyleBackColor = true;
+            btnIngresar.UseVisualStyleBackColor = false;
             btnIngresar.Click += btnIngresar_Click;
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(437, 327);
+            btnSalir.BackColor = Color.Coral;
+            btnSalir.Location = new Point(474, 310);
             btnSalir.Name = "btnSalir";
-            btnSalir.Size = new Size(112, 34);
+            btnSalir.Size = new Size(129, 82);
             btnSalir.TabIndex = 6;
             btnSalir.Text = "SALIR";
-            btnSalir.UseVisualStyleBackColor = true;
+            btnSalir.UseVisualStyleBackColor = false;
             btnSalir.Click += btnSalir_Click;
             // 
             // FrmAcceso
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.LightSeaGreen;
             ClientSize = new Size(800, 450);
             Controls.Add(btnSalir);
             Controls.Add(btnIngresar);

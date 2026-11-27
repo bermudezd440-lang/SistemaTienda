@@ -37,6 +37,7 @@
             // lblTitulo
             // 
             lblTitulo.AutoSize = true;
+            lblTitulo.BackColor = Color.MintCream;
             lblTitulo.Location = new Point(256, 29);
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(234, 25);
@@ -67,7 +68,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.LightBlue;
+            BackColor = Color.LightSeaGreen;
             ClientSize = new Size(800, 450);
             Controls.Add(btnRegresar);
             Controls.Add(dgvConsulta);

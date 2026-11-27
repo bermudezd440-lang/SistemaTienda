@@ -19,7 +19,7 @@ namespace SistemaTienda
 
         private void btnIngresar_Click(object sender, EventArgs e)
         {
-            string usuario = "Mau";
+            string usuario = "contraseña";
             string contraseña = "1234";
 
             if (txtUsuario.Text == usuario && txtContraseña.Text == contraseña)

@@ -62,6 +62,7 @@
             // lblCodigo
             // 
             lblCodigo.AutoSize = true;
+            lblCodigo.BackColor = Color.MintCream;
             lblCodigo.Location = new Point(64, 107);
             lblCodigo.Name = "lblCodigo";
             lblCodigo.Size = new Size(115, 25);
@@ -78,6 +79,7 @@
             // lblNombre
             // 
             lblNombre.AutoSize = true;
+            lblNombre.BackColor = Color.MintCream;
             lblNombre.Location = new Point(22, 188);
             lblNombre.Name = "lblNombre";
             lblNombre.Size = new Size(186, 25);
@@ -94,6 +96,7 @@
             // lblCategoria
             // 
             lblCategoria.AutoSize = true;
+            lblCategoria.BackColor = Color.MintCream;
             lblCategoria.Location = new Point(79, 265);
             lblCategoria.Name = "lblCategoria";
             lblCategoria.Size = new Size(88, 25);
@@ -163,7 +166,7 @@
             // 
             // btnRegresar
             // 
-            btnRegresar.BackColor = Color.Transparent;
+            btnRegresar.BackColor = Color.Tomato;
             btnRegresar.Location = new Point(635, 445);
             btnRegresar.Name = "btnRegresar";
             btnRegresar.Size = new Size(149, 71);
@@ -175,6 +178,7 @@
             // lblPrecio
             // 
             lblPrecio.AutoSize = true;
+            lblPrecio.BackColor = Color.MintCream;
             lblPrecio.Location = new Point(93, 327);
             lblPrecio.Name = "lblPrecio";
             lblPrecio.Size = new Size(60, 25);
@@ -192,7 +196,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.LightBlue;
+            BackColor = Color.LightSeaGreen;
             ClientSize = new Size(878, 594);
             Controls.Add(txtPrecio);
             Controls.Add(lblPrecio);
