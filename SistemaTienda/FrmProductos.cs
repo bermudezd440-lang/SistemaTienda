@@ -170,7 +170,7 @@ namespace SistemaTienda
             SET Nombre = @Nombre,
                 Precio = @Precio,
                 Id_Categoria = @Categoria,
-                Cantidad = @Cantidad,
+                Cantidad = @Cantidad
             WHERE Id_Productos = @Codigo";
 
                 using (SqlCommand comando = new SqlCommand(consulta, conexion))
@@ -181,7 +181,6 @@ namespace SistemaTienda
                     comando.Parameters.AddWithValue("@Precio", precio);
                     comando.Parameters.AddWithValue("@Categoria", cmbCategoria.SelectedValue);
                     comando.Parameters.AddWithValue("@Cantidad", cantidad);
-                    comando.Parameters.AddWithValue("@Codigo", txtCodigo.Text.Trim());
 
                     conexion.Open();
 
